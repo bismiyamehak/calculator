@@ -1,0 +1,49 @@
+.box{
+    width: 450px;
+     height: 450px;
+     border-color: black;
+     border: solid;
+
+}
+.box1{ width: 80px;
+     height: 80px;
+     border-color: black;
+     border: solid;
+     margin-left: 10px;
+     margin-top: 10px;
+
+
+}
+.box2{
+     width: 80px;
+     height: 80px;
+     border-color: black;
+     border: solid;
+     margin-left: 10px;
+     margin-top: 10px;
+    }
+
+.box3{ 
+    width: 80px;
+     height: 80px;
+     border-color: black;
+     border: solid;
+     margin-left: 10px;
+     margin-top: 10px;
+    }
+    .bu{
+        color: blue;
+        background-color: red;
+        cursor: pointer;
+        padding: 12px 25px;
+        margin-top: 10px;
+        margin-left: 2px;
+        
+
+
+    }
+    .pa{
+        color: blue;
+        padding-left:20px ;
+
+    }
